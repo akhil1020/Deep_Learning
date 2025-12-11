@@ -1,0 +1,541 @@
+ID,Language,Level,Vocab,Part of Speech,Meaning,Example,Approved?
+,English,Basics,dog,noun,"a domesticated animal, often kept as a pet",The dog barks loudly.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure,She is very happy today.,FALSE
+,English,Basics,run,verb,to move fast on foot,I like to run in the park.,FALSE
+,English,Basics,quickly,adverb,in a fast manner,He finished his homework quickly.,FALSE
+,English,Basics,cat,noun,a small domesticated carnivorous mammal,The cat is sleeping on the sofa.,FALSE
+,English,Basics,big,adjective,large in size,This box is big.,FALSE
+,English,Basics,eat,verb,to consume food,They eat breakfast together.,FALSE
+,English,Basics,slowly,adverb,in a slow manner,Please speak slowly.,FALSE
+,English,Basics,book,noun,a set of written or printed pages,I am reading a book.,FALSE
+,English,Basics,nice,adjective,pleasant or agreeable,She gave me a nice smile.,FALSE
+,English,Basics,apple,noun,a round fruit with red or green skin and a white inside,I eat an apple every day.,FALSE
+,English,Basics,run,verb,to move quickly on foot,I like to run in the park.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure,She is very happy today.,FALSE
+,English,Basics,quickly,adverb,at a fast speed,He finished his homework quickly.,FALSE
+,English,Basics,father,noun,a male parent,My father is a teacher.,FALSE
+,English,Basics,eat,verb,to consume food,I like to eat pizza.,FALSE
+,English,Basics,blue,adjective,the color of the sky or ocean,The sky is blue.,FALSE
+,English,Basics,slowly,adverb,at a low speed,She walked slowly to school.,FALSE
+,English,Basics,sister,noun,a female sibling,My sister is my best friend.,FALSE
+,English,Basics,play,verb,to engage in activity for enjoyment,Children love to play outside.,FALSE
+,English,Basics,apple,noun,a round fruit that is usually red or green,I eat an apple every day.,FALSE
+,English,Basics,run,verb,to move quickly using your legs,I like to run in the park.,FALSE
+,English,Basics,happy,adjective,feeling joy or pleasure,She is a happy child.,FALSE
+,English,Basics,quickly,adverb,to do something fast,He finished his homework quickly.,FALSE
+,English,Basics,book,noun,a set of written or printed pages bound together,I am reading a book.,FALSE
+,English,Basics,eat,verb,to consume food,I like to eat pizza.,FALSE
+,English,Basics,big,adjective,large in size,This is a big dog.,FALSE
+,English,Basics,slowly,adverb,to do something at a low speed,She walked slowly to school.,FALSE
+,English,Basics,table,noun,a piece of furniture with a flat top and legs,The book is on the table.,FALSE
+,English,Basics,write,verb,to mark letters on a surface,I like to write in my diary.,FALSE
+,English,Basics,small,adjective,little in size,This is a small car.,FALSE
+,English,Basics,carefully,adverb,to do something with attention and caution,He painted the wall carefully.,FALSE
+,English,Basics,chair,noun,"a seat for one person, with a back and four legs",Can you sit on the chair?,FALSE
+,English,Basics,sing,verb,to make musical sounds with the voice,She likes to sing in the shower.,FALSE
+,English,Basics,tall,adjective,having a greater height,He is tall for his age.,FALSE
+,English,Basics,quietly,adverb,to do something with little noise,Please speak quietly in the library.,FALSE
+,English,Basics,cat,noun,a small domesticated animal with fur,My cat is very playful.,FALSE
+,English,Basics,jump,verb,to push off the ground using your legs,The kids love to jump on the trampoline.,FALSE
+,English,Basics,bright,adjective,giving out or reflecting a lot of light,The sun is very bright today.,FALSE
+,English,Basics,loudly,adverb,to do something with a loud sound,The music played loudly at the party.,FALSE
+,English,Basics,apple,noun,a round fruit with red or green skin and a white interior.,She ate an apple for breakfast.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment.,He was happy to see his friend.,FALSE
+,English,Basics,run,verb,to move quickly on foot.,They like to run in the park.,FALSE
+,English,Basics,book,noun,a set of written or printed pages bound together.,She is reading a book about animals.,FALSE
+,English,Basics,big,adjective,large in size or amount.,The elephant is a big animal.,FALSE
+,English,Basics,jump,verb,to push oneself off the ground and into the air.,The dog can jump very high.,FALSE
+,English,Basics,car,noun,"a vehicle with four wheels, typically powered by an engine.",His father drives a fast car.,FALSE
+,English,Basics,cold,adjective,"having a low temperature, especially when compared to the temperature of the human body.",It is cold outside in winter.,FALSE
+,English,Basics,friend,noun,a person whom one knows and with whom one has a bond of mutual affection.,She is my best friend.,FALSE
+,English,Basics,eat,verb,to put food into the mouth and chew and swallow it.,I like to eat pizza.,FALSE
+,English,Basics,apple,noun,"a round fruit with red, green, or yellow skin and a white interior",I ate an apple for a snack.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment,She is happy because she got a new toy.,FALSE
+,English,Basics,run,verb,to move at a speed faster than a walk,I like to run in the park every morning.,FALSE
+,English,Basics,dog,noun,a domesticated carnivorous mammal that is a common pet,My dog loves to play fetch.,FALSE
+,English,Basics,big,adjective,of considerable size or extent,The elephant is a big animal.,FALSE
+,English,Basics,book,noun,"a set of written or printed pages, usually bound with a protective cover",I am reading a book about dinosaurs.,FALSE
+,English,Basics,blue,adjective,a color that resembles the clear sky,The ocean is a beautiful blue color.,FALSE
+,English,Basics,eat,verb,to put food into the mouth and chew and swallow it,I like to eat pizza on Fridays.,FALSE
+,English,Basics,school,noun,a place where children go to learn,My favorite subject at school is math.,FALSE
+,English,Basics,friend,noun,a person whom one knows and has a bond of mutual affection,My best friend is coming over to play.,FALSE
+,English,Basics,apple,noun,"A round fruit with red, green, or yellow skin and a whitish interior.",I like to eat an apple every day.,FALSE
+,English,Basics,run,verb,To move quickly by using the legs.,She likes to run in the park every morning.,FALSE
+,English,Basics,happy,adjective,Feeling or showing pleasure or contentment.,I am happy when I spend time with my friends.,FALSE
+,English,Basics,book,noun,"A set of written, printed, or blank pages fastened together.",I am reading a very interesting book.,FALSE
+,English,Basics,water,noun,A clear liquid that is essential for life and is used for drinking and washing.,It is important to drink enough water every day.,FALSE
+,English,Basics,fast,adjective,Moving or capable of moving at high speed.,My dog is very fast when he runs.,FALSE
+,English,Basics,listen,verb,To give attention to sound or to hear something.,I like to listen to music in my free time.,FALSE
+,English,Basics,friend,noun,A person whom one knows and with whom one has a bond of mutual affection.,My best friend and I play games together.,FALSE
+,English,Basics,school,noun,An institution for educating children and students.,I go to school to learn new things.,FALSE
+,English,Basics,big,adjective,"Of considerable size, extent, or capacity.",That elephant is very big!,FALSE
+,English,Basics,apple,noun,"A round fruit that is usually red, green, or yellow. It is sweet and can be eaten raw or cooked.",She ate an apple for a snack.,FALSE
+,English,Basics,run,verb,To move quickly on foot.,He likes to run in the park every morning.,FALSE
+,English,Basics,happy,adjective,Feeling or showing pleasure or contentment.,She was happy when she received the gift.,FALSE
+,English,Basics,book,noun,"A set of written pages bound together, containing a story or information.",I am reading a fascinating book about history.,FALSE
+,English,Basics,school,noun,A place where children go to learn.,The children go to school five days a week.,FALSE
+,English,Basics,water,noun,A clear liquid that is essential for life.,You should drink plenty of water every day.,FALSE
+,English,Basics,small,adjective,Of a size that is less than normal or usual.,The puppy is really small but very cute.,FALSE
+,English,Basics,friend,noun,A person whom one knows and with whom one has a bond of mutual affection.,My best friend lives in the same neighborhood.,FALSE
+,English,Basics,eat,verb,To consume food.,I like to eat breakfast in the morning.,FALSE
+,English,Basics,car,noun,"A road vehicle, typically with four wheels, powered by an engine.",They drove their car to the beach.,FALSE
+,English,Basics,apple,noun,"a round fruit with red, green, or yellow skin and a whitish interior.",She ate an apple for lunch.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment.,He was happy to see his friends.,FALSE
+,English,Basics,run,verb,to move at a speed faster than a walk.,I like to run in the park.,FALSE
+,English,Basics,book,noun,a set of written or printed pages bound together.,She is reading a book about history.,FALSE
+,English,Basics,small,adjective,not large in size or amount.,The cat is very small.,FALSE
+,English,Basics,water,noun,a clear liquid that is essential for life.,I drink water every day.,FALSE
+,English,Basics,fast,adjective,able to move quickly or operate at high speed.,He is a fast runner.,FALSE
+,English,Basics,friend,noun,a person whom one knows and with whom one has a bond of mutual affection.,My best friend lives in another city.,FALSE
+,English,Basics,learn,verb,to gain knowledge or skill by studying or experience.,I want to learn how to play the guitar.,FALSE
+,English,Basics,chair,noun,"a piece of furniture for one person to sit on, typically with a back and four legs.",She sat on the chair to read her book.,FALSE
+,English,Basics,apple,noun,"A round fruit with red, green, or yellow skin and firm white flesh.",She ate an apple for a snack.,FALSE
+,English,Basics,happy,adjective,Feeling or showing pleasure or contentment.,He was happy when he received the gift.,FALSE
+,English,Basics,run,verb,To move quickly on foot.,I like to run in the park every morning.,FALSE
+,English,Basics,book,noun,"A set of written pages bound together, containing a story or information.",She borrowed a book from the library.,FALSE
+,English,Basics,house,noun,A building for human habitation.,They live in a big house near the beach.,FALSE
+,English,Basics,friend,noun,A person whom one knows and with whom one has a bond of mutual affection.,I am going to the movies with my friend.,FALSE
+,English,Basics,water,noun,"A clear, colorless, odorless, and tasteless liquid necessary for life.",He drinks water after exercising.,FALSE
+,English,Basics,big,adjective,Of considerable size or extent.,The elephant is a big animal.,FALSE
+,English,Basics,eat,verb,To put food into the mouth and chew and swallow it.,We will eat dinner at 6 PM.,FALSE
+,English,Basics,school,noun,An institution for educating children.,My sister goes to school every day.,FALSE
+,English,Basics,apple,noun,"a round fruit that grows on trees and is typically red, green, or yellow",She ate an apple for a snack.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment,He is happy to see his friends.,FALSE
+,English,Basics,run,verb,to move at a speed faster than a walk,I like to run in the park.,FALSE
+,English,Basics,book,noun,"a set of written, printed, or blank pages fastened together",She is reading a book about science.,FALSE
+,English,Basics,teacher,noun,a person who helps students to learn,My teacher gives us homework every week.,FALSE
+,English,Basics,water,noun,a clear liquid that is essential for life,It is important to drink water every day.,FALSE
+,English,Basics,small,adjective,of a size that is less than normal or usual,The cat is very small and cute.,FALSE
+,English,Basics,eat,verb,to put food in your mouth and chew it,They like to eat pizza on Fridays.,FALSE
+,English,Basics,house,noun,a building for people to live in,They bought a new house in the city.,FALSE
+,English,Basics,friend,noun,a person whom one knows and has a bond of mutual affection,She invited her friend to the party.,FALSE
+,English,Basics,apple,noun,"a round fruit that has red, green, or yellow skin and a crisp flesh",She ate an apple for lunch.,FALSE
+,English,Basics,run,verb,to move quickly on foot,He likes to run in the park every morning.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment,She was happy when she received the gift.,FALSE
+,English,Basics,book,noun,"a set of written or printed pages, usually bound with a cover",I am reading a fascinating book about space.,FALSE
+,English,Basics,car,noun,"a road vehicle, typically with four wheels, powered by an engine",He drove his car to work.,FALSE
+,English,Basics,big,adjective,"of considerable size, extent, or capacity",They have a big house with a garden.,FALSE
+,English,Basics,eat,verb,"to put food in the mouth, chew, and swallow it",We will eat dinner at 7 PM.,FALSE
+,English,Basics,friend,noun,a person whom one knows and with whom one has a bond of mutual affection,She is my best friend since childhood.,FALSE
+,English,Basics,water,noun,"a clear, colorless liquid that is essential for life",It is important to drink enough water each day.,FALSE
+,English,Basics,school,noun,an institution for educating children,The children go to school every weekday.,FALSE
+,English,Basics,apple,noun,"a round fruit that is usually red, green, or yellow",She ate an apple for a snack.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment,He was happy to see his friend.,FALSE
+,English,Basics,run,verb,to move quickly on foot,They like to run in the park.,FALSE
+,English,Basics,book,noun,"a set of written, printed, or blank pages fastened together",She borrowed a book from the library.,FALSE
+,English,Basics,big,adjective,large in size or amount,The big dog barked loudly.,FALSE
+,English,Basics,eat,verb,to consume food,They will eat dinner at six o'clock.,FALSE
+,English,Basics,water,noun,a clear liquid that is essential for life,He drank a glass of water.,FALSE
+,English,Basics,school,noun,a place where children go to learn,The children go to school every day.,FALSE
+,English,Basics,friend,noun,a person with whom one has a bond of mutual affection,She is my best friend.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment,The birthday party made him very happy.,FALSE
+,English,Basics,apple,noun,"a round fruit that is typically red, green, or yellow.",I like to eat an apple as a snack.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment.,She felt happy when she received the gift.,FALSE
+,English,Basics,run,verb,to move quickly on foot.,He likes to run in the park every morning.,FALSE
+,English,Basics,book,noun,"a set of written or printed pages, usually bound with a cover.",I am reading a book about animals.,FALSE
+,English,Basics,big,adjective,of considerable size or extent.,The elephant is a big animal.,FALSE
+,English,Basics,water,noun,a clear liquid that is essential for life.,I drink water every day to stay hydrated.,FALSE
+,English,Basics,learn,verb,to acquire knowledge or skill in something.,I want to learn how to play the piano.,FALSE
+,English,Basics,friend,noun,a person whom one knows and with whom one has a bond of mutual affection.,My best friend and I play soccer together.,FALSE
+,English,Basics,school,noun,an institution for educating children.,I go to school from Monday to Friday.,FALSE
+,English,Basics,happy,adjective,feeling or showing pleasure or contentment.,She felt happy when she received the gift.,FALSE
+,English,Progression,equanimity,noun,"mental calmness and composure, especially in a difficult situation",She displayed remarkable equanimity in the face of the crisis.,FALSE
+,English,Progression,ubiquitous,adjective,"present, appearing, or found everywhere",Smartphones have become ubiquitous in modern society.,FALSE
+,English,Progression,meticulous,adjective,showing great attention to detail; very careful and precise,"The artist was meticulous in her work, ensuring every brushstroke was flawless.",FALSE
+,English,Progression,cognizant,adjective,having knowledge or being aware of,He is cognizant of the potential risks associated with the project.,FALSE
+,English,Progression,serendipity,noun,the occurrence of events by chance in a happy or beneficial way,Finding a $20 bill on the ground was a moment of pure serendipity.,FALSE
+,English,Progression,diligent,adjective,showing careful and persistent effort or work,Her diligent study habits resulted in top grades.,FALSE
+,English,Progression,ephemeral,adjective,lasting for a very short time,"Many flowers are ephemeral, blooming only for a few days.",FALSE
+,English,Progression,ambiguous,adjective,open to more than one interpretation; not having one obvious meaning,"The instructions were ambiguous, leading to confusion among the students.",FALSE
+,English,Progression,veracity,noun,conformity to facts; accuracy,The veracity of his statement was questioned due to conflicting evidence.,FALSE
+,English,Progression,innate,adjective,inborn; natural,Humans have an innate ability to communicate.,FALSE
+,English,Progression,aberration,noun,a departure from what is normal or expected,The sudden snowstorm in April was regarded as an aberration in the usually mild weather.,FALSE
+,English,Progression,benevolent,adjective,well-meaning and kindly,Her benevolent smile reassured the frightened children.,FALSE
+,English,Progression,candid,adjective,truthful and straightforward; frank,He gave a candid account of his experience during the trip.,FALSE
+,English,Progression,diligent,adjective,having or showing care and conscientiousness in one's work or duties,"She was diligent in her studies, always completing her assignments on time.",FALSE
+,English,Progression,ephemeral,adjective,lasting for a very short time,"The beauty of the sunrise was ephemeral, fading as quickly as it appeared.",FALSE
+,English,Progression,frivolous,adjective,not having any serious purpose or value,The lawsuit was dismissed as frivolous and lacking merit.,FALSE
+,English,Progression,gelid,adjective,extremely cold; icy,He stepped into the gelid water and immediately felt a shiver.,FALSE
+,English,Progression,harbinger,noun,a person or thing that announces or signals the approach of another,The blooming flowers are a harbinger of the spring season.,FALSE
+,English,Progression,immutable,adjective,unchanging over time or unable to be changed,Some laws of nature are viewed as immutable and universally applicable.,FALSE
+,English,Progression,jubilation,noun,a feeling of great happiness and triumph,The crowd erupted in jubilation when the team won the championship.,FALSE
+,English,Progression,abstruse,adjective,difficult to understand; obscure.,The professor's lectures were so abstruse that many students struggled to keep up.,FALSE
+,English,Progression,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of honking horns and shouting voices made it impossible to concentrate.,FALSE
+,English,Progression,dichotomy,noun,a division or contrast between two things that are represented as being opposed or entirely different.,There is a significant dichotomy between the rich and the poor in this city.,FALSE
+,English,Progression,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset was ephemeral, fading away in just a few moments.",FALSE
+,English,Progression,fortuitous,adjective,happening by accident or chance rather than design.,The fortuitous meeting led to a fruitful partnership between the two companies.,FALSE
+,English,Progression,gregarious,adjective,fond of company; sociable.,"She was gregarious by nature, always surrounded by friends at gatherings.",FALSE
+,English,Progression,hubris,noun,excessive pride or self-confidence.,His hubris ultimately led to his downfall as he underestimated his competitors.,FALSE
+,English,Progression,ineffable,adjective,too great or extreme to be expressed in words.,"The beauty of the landscape was ineffable, leaving us in silent awe.",FALSE
+,English,Progression,juxtaposition,noun,the fact of two things being seen or placed close together for contrasting effect.,The juxtaposition of the modern architecture against the historical buildings created a striking visual contrast.,FALSE
+,English,Progression,kaleidoscope,noun,a constantly changing pattern or sequence of elements.,"The festival was a kaleidoscope of colors and sounds, captivating everyone who attended.",FALSE
+,English,Progression,aberration,noun,"a departure from what is normal, usual, or expected, typically an unwelcome one.",The sudden drop in temperature was an aberration in the typically warm climate of the region.,FALSE
+,English,Progression,cogent,adjective,"clear, logical, and convincing.",Her argument was so cogent that it swayed the opinions of even her staunchest critics.,FALSE
+,English,Progression,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset was ephemeral, disappearing within moments.",FALSE
+,English,Progression,laconic,adjective,using very few words; terse.,His laconic reply suggested that he was not interested in discussing the matter further.,FALSE
+,English,Progression,meticulous,adjective,showing great attention to detail; very careful and precise.,"The artist was meticulous in her work, ensuring every brushstroke was perfect.",FALSE
+,English,Progression,noxious,adjective,"harmful, poisonous, or very unpleasant.",The noxious fumes from the factory posed a serious health risk to nearby residents.,FALSE
+,English,Progression,quintessential,adjective,representing the most perfect or typical example of a quality or class.,"He is the quintessential gentleman, always polite and well-dressed.",FALSE
+,English,Progression,serendipity,noun,the occurrence and development of events by chance in a happy or beneficial way.,Finding that old photograph was pure serendipity; it brought back wonderful memories.,FALSE
+,English,Progression,transient,adjective,lasting only for a short time; impermanent.,The transient nature of the festival attracted thousands of visitors but left a lasting impression.,FALSE
+,English,Progression,vicarious,adjective,experienced in the imagination through the feelings or actions of another person.,"Through her books, she offered readers a vicarious adventure in far-off lands.",FALSE
+,English,Progression,aberration,noun,"a departure from what is normal, usual, or expected, typically one that is unwelcome.",The sudden spike in crime was considered an aberration in the otherwise peaceful neighborhood.,FALSE
+,English,Progression,benevolent,adjective,well-meaning and kindly.,The benevolent woman dedicated her time to helping the less fortunate in her community.,FALSE
+,English,Progression,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of the city made it hard for her to concentrate on her studies.,FALSE
+,English,Progression,deferential,adjective,showing respect or courteous regard.,"He was always deferential to his elders, listening carefully to their advice.",FALSE
+,English,Progression,emulate,verb,"to match or surpass (a person or achievement), typically by imitation.",Many young athletes aspire to emulate the success of their sports idols.,FALSE
+,English,Progression,fortitude,noun,courage in pain or adversity.,She showed great fortitude in facing her illness with a positive attitude.,FALSE
+,English,Progression,gregarious,adjective,fond of company; sociable.,His gregarious nature made him a popular figure at parties.,FALSE
+,English,Progression,heed,verb,to pay attention to; to take notice of.,You should heed the warnings about the storm and prepare accordingly.,FALSE
+,English,Progression,insidious,adjective,"proceeding in a gradual, subtle way, but with harmful effects.",The insidious nature of the disease made it difficult to diagnose until it was too late.,FALSE
+,English,Progression,juxtapose,verb,to place or deal with close together for contrasting effect.,The artist decided to juxtapose light and dark colors to create a striking visual effect.,FALSE
+,English,Progression,aberration,noun,a departure from what is normal or expected,The sudden snowstorm in April was an aberration that surprised everyone.,FALSE
+,English,Progression,benevolent,adjective,well-meaning and kindly,The benevolent woman donated her time and money to help the local shelter.,FALSE
+,English,Progression,cognizant,adjective,having knowledge or being aware of,She was cognizant of the challenges ahead and prepared accordingly.,FALSE
+,English,Progression,dichotomy,noun,a division or contrast between two things that are represented as being opposed or entirely different,There is a stark dichotomy between the rich and the poor in that city.,FALSE
+,English,Progression,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, fading away in minutes.",FALSE
+,English,Progression,facetious,adjective,treating serious issues with deliberately inappropriate humor,His facetious remarks during the meeting were not well received.,FALSE
+,English,Progression,garrulous,adjective,"excessively talkative, especially on trivial matters",The garrulous neighbor told me every detail of her trip to the grocery store.,FALSE
+,English,Progression,harangue,noun,a lengthy and aggressive speech,The politician's harangue left many in the audience feeling frustrated.,FALSE
+,English,Progression,ineffable,adjective,too great or extreme to be expressed in words,"The beauty of the landscape was ineffable, leaving us all in silent awe.",FALSE
+,English,Progression,juxtaposition,noun,the fact of two things being seen or placed close together for contrasting effect,The juxtaposition of the old house and the new skyscraper highlighted the city's rapid development.,FALSE
+,English,Progression,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, disappearing within minutes.",FALSE
+,English,Progression,meticulous,adjective,showing great attention to detail; very careful and precise,"She was meticulous in her research, ensuring every source was accurately cited.",FALSE
+,English,Progression,ambiguous,adjective,open to more than one interpretation; not having one obvious meaning,"His instructions were ambiguous, leading to confusion among the team members.",FALSE
+,English,Progression,candid,adjective,truthful and straightforward; frank,The interview was refreshing because of her candid responses.,FALSE
+,English,Progression,innovative,adjective,introducing new ideas; original and creative in thinking,The company's innovative approach to technology set it apart from its competitors.,FALSE
+,English,Progression,benevolent,adjective,well-meaning and kindly,The benevolent organization provides aid to those in need.,FALSE
+,English,Progression,resilient,adjective,able to withstand or recover quickly from difficult conditions,The resilient community rebuilt their homes after the devastating storm.,FALSE
+,English,Progression,ubiquitous,adjective,"present, appearing, or found everywhere",Smartphones have become ubiquitous in modern society.,FALSE
+,English,Progression,altruistic,adjective,showing a selfless concern for the well-being of others,Her altruistic nature led her to volunteer at the homeless shelter every weekend.,FALSE
+,English,Progression,diligent,adjective,showing care and effort in one's work or duties,"He was diligent in his studies, ensuring he understood every concept before moving on.",FALSE
+,English,Progression,aberration,noun,a departure from what is normal or expected,The sudden spike in temperatures during winter was considered an aberration.,FALSE
+,English,Progression,benevolent,adjective,well-meaning and kindly,The benevolent old man spent his afternoons helping the children in the neighborhood.,FALSE
+,English,Progression,candid,adjective,truthful and straightforward; frank,"She gave a candid review of the movie, highlighting both its strengths and weaknesses.",FALSE
+,English,Progression,diligent,adjective,having or showing care and conscientiousness in one's work or duties,His diligent efforts in studying paid off when he received top marks.,FALSE
+,English,Progression,eclectic,adjective,"deriving ideas, style, or taste from a broad and diverse range of sources",Her eclectic taste in music made her playlists quite unique.,FALSE
+,English,Progression,foment,verb,to instigate or stir up (an undesirable or violent sentiment or course of action),The leader was accused of trying to foment unrest among the population.,FALSE
+,English,Progression,garrulous,adjective,"excessively talkative, especially on trivial matters",The garrulous neighbor would often engage anyone in lengthy discussions about gardening.,FALSE
+,English,Progression,harbinger,noun,a person or thing that announces or signals the approach of another,The blooming flowers are often seen as a harbinger of spring.,FALSE
+,English,Progression,insidious,adjective,"proceeding in a gradual, subtle way, but with harmful effects",The insidious disease went undetected for years before symptoms appeared.,FALSE
+,English,Progression,juxtapose,verb,to place or deal with close together for contrasting effect,The artist decided to juxtapose bright colors with darker shades to create depth in her painting.,FALSE
+,English,Progression,diligence,noun,careful and persistent effort or work,Her diligence in studying for the exam paid off with excellent grades.,FALSE
+,English,Progression,ambiguous,adjective,open to more than one interpretation; not having one obvious meaning,"The instructions were ambiguous, leading to confusion among the students.",FALSE
+,English,Progression,meticulous,adjective,showing great attention to detail; very careful and precise,"He was meticulous in his research, ensuring every detail was accounted for.",FALSE
+,English,Progression,resilient,adjective,able to recover quickly from difficulties; tough,The resilient community rebuilt their homes after the devastating storm.,FALSE
+,English,Progression,innovative,adjective,introducing new ideas; original and creative in thinking,The innovative design of the product attracted a lot of attention.,FALSE
+,English,Progression,collaborate,verb,to work jointly with others or together especially in an intellectual endeavor,The two companies decided to collaborate on a new project.,FALSE
+,English,Progression,elucidate,verb,to make something clear; to explain,The professor used diagrams to elucidate the complex theories.,FALSE
+,English,Progression,perseverance,noun,persistence in doing something despite difficulty or delay in achieving success,Her perseverance in pursuing her goals inspired everyone around her.,FALSE
+,English,Progression,proficient,adjective,"well advanced in an art, occupation, or branch of knowledge","She is proficient in several languages, making her an asset to the team.",FALSE
+,English,Progression,contemplate,verb,to think about something carefully and for a long time,He decided to contemplate his future options before making a decision.,FALSE
+,English,Progression,aberration,noun,a departure from what is normal or typical,The sudden drop in temperature was an aberration from the usual summer weather.,FALSE
+,English,Progression,benevolent,adjective,well-meaning and kindly,The benevolent old man donated his fortune to charity.,FALSE
+,English,Progression,cacophony,noun,"a harsh, discordant mixture of sounds",The cacophony of the city streets was overwhelming.,FALSE
+,English,Progression,diligent,adjective,showing care and effort in one's work or duties,"She was diligent in her studies, ensuring she understood every topic.",FALSE
+,English,Progression,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, fading quickly into night.",FALSE
+,English,Progression,frugal,adjective,sparing or economical with regard to money or resources,"He was frugal, always looking for ways to save on household expenses.",FALSE
+,English,Progression,gregarious,adjective,fond of company; sociable,Her gregarious nature made her the life of the party.,FALSE
+,English,Progression,harbinger,noun,a person or thing that announces or signals the approach of another,The robin is often seen as a harbinger of spring.,FALSE
+,English,Progression,impeccable,adjective,in accordance with the highest standards; faultless,His impeccable manners made a great impression on his guests.,FALSE
+,English,Progression,juxtaposition,noun,the fact of two things being seen or placed close together with contrasting effect,The juxtaposition of the bright colors against the dull background made the painting stand out.,FALSE
+,English,Skill builder,abundance,noun,a large quantity of something,There was an abundance of food at the festival.,FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent donor contributed a large sum to the charity.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward,She gave a candid response to the difficult question.,FALSE
+,English,Skill builder,diligent,adjective,showing care and effort in one's work or duties,The diligent student studied every night for the exam.,FALSE
+,English,Skill builder,emerge,verb,to come into view or become apparent,The sun began to emerge from behind the clouds.,FALSE
+,English,Skill builder,frugal,adjective,careful with money or resources,"He is frugal, always looking for discounts and deals.",FALSE
+,English,Skill builder,grasp,verb,to understand something fully,It took a while for her to grasp the complex concept.,FALSE
+,English,Skill builder,hypothetical,adjective,based on a suggested idea or theory,"In a hypothetical situation, what would you do if you won the lottery?",FALSE
+,English,Skill builder,innovate,verb,"to introduce new ideas, methods, or products",Companies must innovate to stay competitive in the market.,FALSE
+,English,Skill builder,judicious,adjective,"having, showing, or done with good judgment or sense",It is judicious to plan ahead for unexpected expenses.,FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent teacher often stayed after school to help students with their homework.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,"She gave a candid response during the interview, which impressed the panel.",FALSE
+,English,Skill builder,diligent,adjective,having or showing care and conscientiousness in one's work or duties,The diligent student worked tirelessly to improve her grades.,FALSE
+,English,Skill builder,emulate,verb,"to match or surpass a person or achievement, typically by imitation",Many young athletes try to emulate the skills of their favorite sports heroes.,FALSE
+,English,Skill builder,fortuitous,adjective,happening by accident or chance rather than by design,It was fortuitous that they met at the café just when they needed each other's advice.,FALSE
+,English,Skill builder,gregarious,adjective,fond of company; sociable,His gregarious nature made him the life of every party.,FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise,"The architect was meticulous in her designs, ensuring everything was perfect.",FALSE
+,English,Skill builder,obstinate,adjective,stubbornly refusing to change one's opinion or chosen course of action,"Despite the evidence presented, he remained obstinate in his beliefs.",FALSE
+,English,Skill builder,pragmatic,adjective,dealing with things sensibly and realistically,Her pragmatic approach to the problem helped the team find a viable solution quickly.,FALSE
+,English,Skill builder,zealous,adjective,having or showing zeal; passionate,The zealous volunteers worked long hours to make the charity event a success.,FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent woman volunteered at the local shelter every weekend.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,The teacher appreciated the student's candid feedback about the project.,FALSE
+,English,Skill builder,diligent,adjective,having or showing care and conscientiousness in one's work or duties,"She has been a diligent worker, always completing her tasks on time.",FALSE
+,English,Skill builder,emulate,verb,"to match or surpass, typically by imitation",He tried to emulate his older sibling's success in school.,FALSE
+,English,Skill builder,frugal,adjective,sparing or economical with regard to money or food,"She leads a frugal lifestyle, always looking for discounts and sales.",FALSE
+,English,Skill builder,genuine,adjective,truly what something is said to be; authentic,His genuine smile made everyone feel at ease.,FALSE
+,English,Skill builder,hypothetical,adjective,based on or serving as a hypothesis; supposed,"In the discussion, they explored a hypothetical situation where they won the lottery.",FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise,Her meticulous nature ensured that every detail of the project was perfect.,FALSE
+,English,Skill builder,persevere,verb,to continue in a course of action even in the face of difficulty,"Despite the challenges, he decided to persevere and complete his degree.",FALSE
+,English,Skill builder,substantiate,verb,to provide evidence to support or prove the truth of something,The scientist had to substantiate her findings with rigorous experiments.,FALSE
+,English,Skill builder,abundant,adjective,existing in large quantities; plentiful,The garden was filled with abundant flowers in full bloom.,FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent old man donated his time to help the local shelter.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,"She gave a candid review of the movie, highlighting both its strengths and weaknesses.",FALSE
+,English,Skill builder,diligent,adjective,having or showing care and conscientiousness in one's work or duties,The diligent student studied late into the night to prepare for the exam.,FALSE
+,English,Skill builder,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, disappearing within minutes.",FALSE
+,English,Skill builder,frivolous,adjective,not having any serious purpose or value,They spent their money on frivolous items instead of saving for the future.,FALSE
+,English,Skill builder,gregarious,adjective,fond of company; sociable,His gregarious nature made him a popular figure at social gatherings.,FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise,She was meticulous in her preparations for the presentation.,FALSE
+,English,Skill builder,tenacious,adjective,tending to keep a firm hold of something; persistent,Her tenacious spirit helped her overcome many obstacles in her career.,FALSE
+,English,Skill builder,vulnerable,adjective,capable of being physically or emotionally harmed,Children are particularly vulnerable to bullying at school.,FALSE
+,English,Skill builder,arduous,adjective,involving a lot of effort and hard work,Climbing the mountain was an arduous task that required many hours of perseverance.,FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent woman volunteered her time at the shelter to help those in need.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,"She appreciated his candid opinion about the project, as it helped her improve her work.",FALSE
+,English,Skill builder,disparage,verb,regard or represent as being of little worth,It's unkind to disparage someone's efforts when they are trying their best.,FALSE
+,English,Skill builder,emulate,verb,"match or surpass a person or achievement, typically by imitation","He tried to emulate his father’s work ethic, believing it was the key to success.",FALSE
+,English,Skill builder,fortuitous,adjective,happening by accident or chance rather than design,Their meeting was fortuitous and led to a successful business partnership.,FALSE
+,English,Skill builder,garrulous,adjective,"excessively talkative, especially on trivial matters",The garrulous neighbor always had a new story to share during their weekly chats.,FALSE
+,English,Skill builder,haphazard,adjective,lacking any obvious principle of organization,"The books were arranged in a haphazard manner, making it difficult to find anything.",FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise,Her meticulous notes ensured that she understood every aspect of the topic.,FALSE
+,English,Skill builder,zealous,adjective,having or showing passion or enthusiasm for something,"The zealous supporters rallied behind their team, creating an electrifying atmosphere.",FALSE
+,English,Skill builder,adamant,adjective,refusing to be persuaded or to change one's mind,"She was adamant about not attending the meeting, despite her boss's insistence.",FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent organization provided food and shelter to those in need.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,He gave a candid answer to the journalist's question.,FALSE
+,English,Skill builder,diligent,adjective,having or showing care and conscientiousness in one's work or duties,She is a diligent student who always submits her assignments on time.,FALSE
+,English,Skill builder,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, fading away within moments.",FALSE
+,English,Skill builder,frivolous,adjective,not having any serious purpose or value,They spent their money on frivolous items instead of saving for the future.,FALSE
+,English,Skill builder,gregarious,adjective,fond of company; sociable,He is a gregarious person who enjoys going to parties and meeting new people.,FALSE
+,English,Skill builder,haphazard,adjective,lacking any obvious principle of organization,"The documents were stacked in a haphazard fashion, making them difficult to find.",FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise,"She is meticulous in her research, ensuring every source is accurately cited.",FALSE
+,English,Skill builder,nostalgia,noun,a sentimental longing or wistful affection for the past,He felt a wave of nostalgia as he looked through old photographs from his childhood.,FALSE
+,English,Skill builder,abate,verb,to become less intense or widespread,"The storm began to abate, allowing the sun to shine through the clouds.",FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent woman donated her time and resources to help the local shelter.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,She appreciated his candid feedback on her presentation.,FALSE
+,English,Skill builder,diligent,adjective,showing care and effort in your work or duties,The diligent student spent hours studying for the final exam.,FALSE
+,English,Skill builder,embellish,verb,to make something more attractive by adding decorative details,She decided to embellish her dress with sequins for the party.,FALSE
+,English,Skill builder,frugal,adjective,sparing or economical with regard to money or food,"He maintained a frugal lifestyle, saving money wherever possible.",FALSE
+,English,Skill builder,genuine,adjective,truly what something is said to be; authentic,Her genuine smile made everyone feel welcome.,FALSE
+,English,Skill builder,hinder,verb,"to create difficulties for someone or something, resulting in a delay or obstruction",The heavy rain might hinder our progress on the hike.,FALSE
+,English,Skill builder,juxtapose,verb,to place or deal with close together for contrasting effect,The artist chose to juxtapose light and dark colors in her painting.,FALSE
+,English,Skill builder,keen,adjective,having or showing eagerness or enthusiasm,He has a keen interest in learning new languages.,FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent man donated a large sum of money to the local charity.,FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise,"She was meticulous in her research, ensuring every fact was accurate.",FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,His candid remarks about the project were appreciated by the team.,FALSE
+,English,Skill builder,diligent,adjective,having or showing care and conscientiousness in one's work or duties,The diligent student spent hours studying for the exam.,FALSE
+,English,Skill builder,versatile,adjective,able to adapt or be adapted to many different functions or activities,The versatile actor can play a wide range of roles.,FALSE
+,English,Skill builder,resilient,adjective,able to withstand or recover quickly from difficult conditions,The resilient community rebuilt itself after the natural disaster.,FALSE
+,English,Skill builder,innovative,adjective,featuring new methods; advanced and original,The innovative design of the product caught everyone's attention.,FALSE
+,English,Skill builder,authentic,adjective,of undisputed origin; genuine,The museum displayed authentic artifacts from the ancient civilization.,FALSE
+,English,Skill builder,gregarious,adjective,fond of company; sociable,She was a gregarious person who loved hosting parties.,FALSE
+,English,Skill builder,transient,adjective,lasting only for a short time; impermanent,The transient nature of the weather made it difficult to plan the outdoor event.,FALSE
+,English,Skill builder,abandon,verb,"to give up completely a course of action, a practice, or a way of life",They decided to abandon the project due to lack of funding.,FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly,The benevolent man donated a large sum to the local orphanage.,FALSE
+,English,Skill builder,candid,adjective,truthful and straightforward; frank,I appreciate your candid feedback on my presentation.,FALSE
+,English,Skill builder,diligent,adjective,having or showing care and conscientiousness in one's work or duties,She is a diligent student who always meets her deadlines.,FALSE
+,English,Skill builder,emulate,verb,"to match or surpass, typically by imitation",He tried to emulate his older brother's achievements.,FALSE
+,English,Skill builder,frustrate,verb,"to prevent from progressing, succeeding, or being fulfilled",His constant interruptions frustrated her ability to focus.,FALSE
+,English,Skill builder,gregarious,adjective,fond of company; sociable,"As a gregarious person, she thrives in social gatherings.",FALSE
+,English,Skill builder,hinder,verb,"to create difficulties for someone or something, resulting in a delay or obstruction",The heavy rain may hinder our travel plans.,FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise,He is meticulous about keeping his desk organized.,FALSE
+,English,Skill builder,resilient,adjective,able to withstand or recover quickly from difficult conditions,The resilient community came together to rebuild after the disaster.,FALSE
+,English,Skill builder,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset was ephemeral, disappearing within minutes.",FALSE
+,English,Skill builder,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of traffic made it hard to concentrate.,FALSE
+,English,Skill builder,meticulous,adjective,showing great attention to detail; very careful and precise.,"The artist was meticulous in her work, ensuring every detail was perfect.",FALSE
+,English,Skill builder,benevolent,adjective,well-meaning and kindly.,The benevolent woman donated her time and money to help those in need.,FALSE
+,English,Skill builder,quintessential,adjective,representing the most perfect or typical example of a quality or class.,"She is the quintessential soccer mom, always cheering on her kids.",FALSE
+,English,Skill builder,diligent,adjective,having or showing care and conscientiousness in one's work or duties.,His diligent efforts in studying paid off when he aced the exam.,FALSE
+,English,Skill builder,ambiguous,adjective,open to more than one interpretation; not having one obvious meaning.,"The instructions were ambiguous, leading to different interpretations by the team.",FALSE
+,English,Skill builder,resilient,adjective,able to withstand or recover quickly from difficult conditions.,"Children can be remarkably resilient, often bouncing back from challenges.",FALSE
+,English,Skill builder,persistence,noun,the firm or obstinate continuance in a course of action in spite of difficulty or opposition.,Her persistence in pursuing her goals ultimately led to her success.,FALSE
+,English,Skill builder,ubiquitous,adjective,"present, appearing, or found everywhere.",Smartphones have become ubiquitous in modern society.,FALSE
+,English,Expert,abscond,verb,"to leave hurriedly and secretly, typically to avoid detection or arrest.","The embezzler decided to abscond with the company's funds, leaving no trace behind.",FALSE
+,English,Expert,alacrity,noun,brisk and cheerful readiness.,"She accepted the invitation with alacrity, eager to attend the gala.",FALSE
+,English,Expert,pernicious,adjective,"having a harmful effect, especially in a gradual or subtle way.","The pernicious weed spread through the garden, choking out all the native plants.",FALSE
+,English,Expert,mendacious,adjective,not telling the truth; lying.,"The politician was known for his mendacious statements, often misleading the public.",FALSE
+,English,Expert,laconic,adjective,using very few words; concise to the point of seeming rude or mysterious.,His laconic reply left everyone in the meeting wondering what he truly thought.,FALSE
+,English,Expert,nefarious,adjective,wicked or criminal; villainous.,The nefarious plot was uncovered before it could be put into action.,FALSE
+,English,Expert,quixotic,adjective,exceedingly idealistic; unrealistic and impractical.,His quixotic vision for world peace was admired but deemed unachievable by many.,FALSE
+,English,Expert,recalcitrant,adjective,having an obstinately uncooperative attitude toward authority or discipline.,"The recalcitrant student refused to follow the classroom rules, causing disruption.",FALSE
+,English,Expert,sanguine,adjective,"optimistic or positive, especially in an apparently bad or difficult situation.","Despite the grim outlook, she remained sanguine about the project's success.",FALSE
+,English,Expert,vitriolic,adjective,filled with bitter criticism or malice.,The editor's vitriolic review of the book made it clear he had no respect for the author.,FALSE
+,English,Expert,epistemology,noun,"the study of knowledge, its nature and how it can be acquired.",Epistemology raises questions about the limits of human understanding.,FALSE
+,English,Expert,sesquipedalian,adjective,characterized by long words; long-winded.,His sesquipedalian style made the lecture difficult to follow.,FALSE
+,English,Expert,apocryphal,adjective,"of doubtful authenticity, although widely circulated as being true.",The apocryphal tale of George Washington cutting down a cherry tree is well-known.,FALSE
+,English,Expert,paradigm,noun,a typical example or pattern of something; a model.,The shift from a manufacturing economy to a service economy represents a significant paradigm shift.,FALSE
+,English,Expert,anachronism,noun,"a thing belonging or appropriate to a period other than that in which it exists, especially a thing that is conspicuously old-fashioned.",The use of modern technology in a film set in the 18th century was a glaring anachronism.,FALSE
+,English,Expert,ineffable,adjective,too great or extreme to be expressed in words.,The ineffable beauty of the sunset left the spectators in awe.,FALSE
+,English,Expert,palimpsest,noun,a manuscript or piece of writing material on which the original writing has been effaced to make room for later writing but of which traces remain.,The ancient palimpsest revealed layers of texts from different historical periods.,FALSE
+,English,Expert,juxtaposition,noun,the fact of two things being seen or placed close together with contrasting effect.,The juxtaposition of the luxury hotel against the rundown buildings highlighted the city's socioeconomic disparity.,FALSE
+,English,Expert,sonder,noun,the realization that each passerby has a life as vivid and complex as your own.,"In a crowded subway, I often experience sonder, contemplating the stories of the strangers around me.",FALSE
+,English,Expert,quixotic,adjective,exceedingly idealistic; unrealistic and impractical.,His quixotic quest to end world hunger was admirable but ultimately unattainable.,FALSE
+,English,Expert,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunrise is ephemeral, disappearing within moments.",FALSE
+,English,Expert,sophistry,noun,"the use of fallacious arguments, with the intent to deceive.","His argument was nothing more than sophistry, cleverly designed to mislead the audience.",FALSE
+,English,Expert,intransigent,adjective,unwilling or refusing to change one's views or to agree about something.,The negotiations failed due to the intransigent stance of both parties.,FALSE
+,English,Expert,abrogate,verb,"to repeal or do away with a law, right, or formal agreement.",The new administration planned to abrogate the outdated policy that limited freedoms.,FALSE
+,English,Expert,neologism,noun,a newly coined word or expression.,"In the world of technology, many neologisms have emerged to describe new concepts.",FALSE
+,English,Expert,antipathy,noun,a deep-seated feeling of aversion or dislike.,"Despite their shared interests, there was a palpable antipathy between the two colleagues.",FALSE
+,English,Expert,obfuscate,verb,to deliberately make something unclear or difficult to understand.,The politician's responses seemed designed to obfuscate the truth rather than clarify it.,FALSE
+,English,Expert,pulchritudinous,adjective,physically beautiful; comely.,The pulchritudinous landscape left the travelers in awe as they ventured into the valley.,FALSE
+,English,Expert,enervate,verb,to weaken or drain of energy or vitality.,The long hours of work would enervate even the most dedicated employees.,FALSE
+,English,Expert,mendacious,adjective,not telling the truth; lying.,"The mendacious tales spun by the author captivated readers, despite their inherent falsehoods.",FALSE
+,English,Expert,esoteric,adjective,Intended for or likely to be understood by only a small number of people with a specialized knowledge or interest.,The professor's lecture on quantum mechanics was so esoteric that only a handful of students grasped the concepts.,FALSE
+,English,Expert,pseudonym,noun,"A fictitious name, especially one used by an author.","Samuel Clemens is better known by his pseudonym, Mark Twain.",FALSE
+,English,Expert,juxtaposition,noun,The fact of two things being seen or placed close together for contrasting effect.,The juxtaposition of the dark storm clouds and the sunlit mountains created a dramatic landscape.,FALSE
+,English,Expert,ubiquitous,adjective,"Present, appearing, or found everywhere.","Smartphones have become ubiquitous in modern society, with people using them for countless tasks.",FALSE
+,English,Expert,dichotomy,noun,A division or contrast between two things that are represented as being opposed or entirely different.,The dichotomy between good and evil is a common theme in literature.,FALSE
+,English,Expert,ephemeral,adjective,Lasting for a very short time.,"Social media trends are often ephemeral, quickly fading from public consciousness.",FALSE
+,English,Expert,anachronism,noun,"A thing belonging or appropriate to a period other than that in which it exists, especially a thing that is conspicuously old-fashioned.",The presence of a smartphone in a film set in the 18th century is a glaring anachronism.,FALSE
+,English,Expert,innate,adjective,Inborn; natural.,Many scientists argue that certain behavioral traits are innate rather than learned.,FALSE
+,English,Expert,sophistry,noun,"The use of fallacious arguments, especially with the intention of deceiving.",The politician's speech was filled with sophistry designed to manipulate public opinion.,FALSE
+,English,Expert,sine qua non,noun,An essential condition; a thing that is absolutely necessary.,"Trust is the sine qua non of any successful relationship, both personal and professional.",FALSE
+,English,Expert,philanthropy,noun,"the desire to promote the welfare of others, typically through the donation of money to good causes.",His philanthropy has significantly improved educational opportunities in underprivileged communities.,FALSE
+,English,Expert,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset was ephemeral, disappearing as quickly as it had arrived.",FALSE
+,English,Expert,juxtaposition,noun,the fact of two things being seen or placed close together for contrasting effect.,The artist's use of juxtaposition highlighted the stark differences between wealth and poverty.,FALSE
+,English,Expert,inscrutable,adjective,impossible to understand or interpret.,Her inscrutable expression made it difficult to discern her true feelings.,FALSE
+,English,Expert,cognizant,adjective,having knowledge or being aware of.,He was cognizant of the challenges that lay ahead in his new position.,FALSE
+,English,Expert,mellifluous,adjective,pleasant to hear; sounding sweet and smooth.,The singer's mellifluous voice captivated everyone in the audience.,FALSE
+,English,Expert,nefarious,adjective,wicked or criminal; villainous.,The nefarious plan was uncovered just in time to prevent a disaster.,FALSE
+,English,Expert,obfuscate,verb,to deliberately make something difficult to understand.,The politician tried to obfuscate his stance on the issue to avoid controversy.,FALSE
+,English,Expert,quintessential,adjective,representing the most perfect or typical example of a quality or class.,"She is the quintessential entrepreneur, always innovating and leading with passion.",FALSE
+,English,Expert,surreptitious,adjective,"kept secret, especially because it would not be approved of.","He took a surreptitious glance at his watch, anxious to leave the meeting.",FALSE
+,English,Expert,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, disappearing into darkness within minutes.",FALSE
+,English,Expert,disparate,adjective,essentially different in kind; not allowing comparison,The two cultures were so disparate that integration seemed almost impossible.,FALSE
+,English,Expert,sycophant,noun,a person who acts obsequiously toward someone important in order to gain advantage,"The office was filled with sycophants who praised the boss's every decision, no matter how flawed.",FALSE
+,English,Expert,perfunctory,adjective,carried out with a minimum of effort or reflection,His perfunctory response suggested he was more interested in finishing the conversation than in what I was saying.,FALSE
+,English,Expert,redolent,adjective,strongly reminiscent or suggestive of something,"The old house was redolent of childhood memories, filled with the scent of dried lavender and aged wood.",FALSE
+,English,Expert,anathema,noun,a person or thing detested or loathed,"For many environmentalists, pollution is anathema; they dedicate their lives to combatting it.",FALSE
+,English,Expert,machination,noun,"a plot or scheme, especially one that is devious or underhanded",The political machinations behind the scenes were more complex than anyone had anticipated.,FALSE
+,English,Expert,obfuscate,verb,to deliberately make something difficult to understand,The politician tried to obfuscate the facts in order to confuse the electorate.,FALSE
+,English,Expert,quixotic,adjective,exceedingly idealistic; unrealistic and impractical,His quixotic quest for the perfect utopia led him to make many enemies.,FALSE
+,English,Expert,neologism,noun,a newly coined word or expression,The rise of social media has led to the creation of numerous neologisms that capture modern phenomena.,FALSE
+,English,Expert,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset was ephemeral, fading quickly as darkness descended.",FALSE
+,English,Expert,quixotic,adjective,exceedingly idealistic; unrealistic and impractical.,His quixotic quest for the perfect love led him to many unsuccessful relationships.,FALSE
+,English,Expert,laconic,adjective,using very few words; terse or concise.,His laconic reply suggested that he was uninterested in continuing the conversation.,FALSE
+,English,Expert,nihilism,noun,"the rejection of all religious and moral principles, often in the belief that life is meaningless.",The philosophy of nihilism can lead to a sense of despair and disillusionment.,FALSE
+,English,Expert,serendipity,noun,the occurrence of events by chance in a happy or beneficial way.,Her discovery of the rare book in the second-hand store was pure serendipity.,FALSE
+,English,Expert,esoteric,adjective,intended for or likely to be understood by only a small number of people with specialized knowledge.,The professor's lecture on quantum mechanics was filled with esoteric concepts that bewildered most of the audience.,FALSE
+,English,Expert,perfunctory,adjective,carried out with a minimum of effort or reflection; superficial.,His perfunctory greeting showed he was not really interested in the conversation.,FALSE
+,English,Expert,nefarious,adjective,wicked or criminal; villainous.,The villain's nefarious plans to take over the world were foiled by the heroic protagonist.,FALSE
+,English,Expert,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of the city traffic made it difficult to concentrate on my thoughts.,FALSE
+,English,Expert,imbroglio,noun,"an extremely confused, complicated, or confusing situation.",The political imbroglio resulted in a series of resignations and public outcry.,FALSE
+,English,Expert,pulchritude,noun,great beauty or physical attractiveness,The pulchritude of the landscape left the artists in awe.,FALSE
+,English,Expert,obfuscate,verb,to deliberately make something unclear or difficult to understand,The politician's complex language seemed designed to obfuscate his true intentions.,FALSE
+,English,Expert,sublime,adjective,of such excellence or beauty as to inspire great admiration or awe,The sublime view from the mountaintop was worth the arduous hike.,FALSE
+,English,Expert,panacea,noun,a solution or remedy for all difficulties or diseases,"While the new policy was seen as a panacea for economic woes, its effectiveness was widely debated.",FALSE
+,English,Expert,esoteric,adjective,intended for or likely to be understood by only a small number of people with a specialized knowledge,The professor’s esoteric theories on quantum mechanics baffled his students.,FALSE
+,English,Expert,mellifluous,adjective,sweet or musical; pleasant to hear,Her mellifluous voice captivated the audience throughout the concert.,FALSE
+,English,Expert,incontrovertible,adjective,not able to be denied or disputed,"The evidence presented was incontrovertible, leading to a swift conclusion in the trial.",FALSE
+,English,Expert,exacerbate,verb,"to make a problem, bad situation, or negative feeling worse",The lack of communication only served to exacerbate the existing tensions.,FALSE
+,English,Expert,hackneyed,adjective,lacking significance through having been overused; unoriginal and trite,The screenplay was filled with hackneyed phrases that failed to engage the audience.,FALSE
+,English,Expert,quintessential,adjective,representing the most perfect or typical example of a quality or class,"He is the quintessential gentleman, always displaying courtesy and respect.",FALSE
+,English,Expert,abstruse,adjective,difficult to understand; obscure.,The professor's lecture on quantum mechanics was so abstruse that many students were left confused.,FALSE
+,English,Expert,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset was ephemeral, disappearing within minutes as darkness fell.",FALSE
+,English,Expert,axiomatic,adjective,self-evident or unquestionable.,It is axiomatic that hard work leads to success in any field.,FALSE
+,English,Expert,ubiquitous,adjective,"present, appearing, or found everywhere.","Smartphones have become ubiquitous in modern society, influencing how we communicate.",FALSE
+,English,Expert,esoteric,adjective,intended for or likely to be understood by only a small number of people with a specialized knowledge.,The scientist's research on string theory was so esoteric that few outside the field could grasp its implications.,FALSE
+,English,Expert,nebulous,adjective,in the form of a cloud or haze; unclear or ill-defined.,"The project's goals were still nebulous, making it difficult for the team to move forward.",FALSE
+,English,Expert,perfunctory,adjective,carried out with a minimum of effort or reflection.,His perfunctory response to the question indicated he had not truly engaged with the topic.,FALSE
+,English,Expert,antipathy,noun,a deep-seated feeling of aversion.,Her antipathy towards the political regime influenced her decision to become an activist.,FALSE
+,English,Expert,equanimity,noun,"mental calmness, stability, or composure, especially in a difficult situation.",She faced the unexpected challenges of her job with remarkable equanimity.,FALSE
+,English,Expert,recalcitrant,adjective,having an obstinately uncooperative attitude towards authority or discipline.,"The recalcitrant student repeatedly ignored the teacher's instructions, leading to disciplinary action.",FALSE
+,English,Expert,synecdoche,noun,a figure of speech in which a part is made to represent the whole or vice versa,Using 'wheels' to refer to a car is an example of synecdoche.,FALSE
+,English,Expert,ephemeral,adjective,lasting for a very short time,"The beauty of the sunrise is ephemeral, fading within moments.",FALSE
+,English,Expert,neologism,noun,a newly coined word or expression,"With the rise of technology, many neologisms have entered the lexicon.",FALSE
+,English,Expert,recapitulate,verb,to summarize or restate the main points of something,The professor recapitulated the main themes of the lecture before concluding.,FALSE
+,English,Expert,cacophony,noun,"a harsh, discordant mixture of sounds",The cacophony of the city streets made it difficult to concentrate.,FALSE
+,English,Expert,sesquipedalian,adjective,characterized by long words; long-winded,His sesquipedalian speech was impressive but hard to follow.,FALSE
+,English,Expert,obfuscate,verb,to deliberately make something unclear or difficult to understand,The legal language tends to obfuscate the terms of the contract.,FALSE
+,English,Expert,perfunctory,adjective,performed as a routine duty; hasty and superficial,Her perfunctory smile did not convey genuine interest.,FALSE
+,English,Expert,insidious,adjective,"proceeding in a gradual, subtle way but with harmful effects",The insidious nature of the disease made it difficult to diagnose early.,FALSE
+,English,Expert,sonder,noun,the realization that each random passerby is living a life as vivid and complex as your own,"While walking through the crowded city, he experienced a moment of sonder, contemplating the lives of those around him.",FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset was ephemeral, fading into darkness within minutes.",FALSE
+,English,Elite,lambent,adjective,"glowing, gleaming, or flickering with a soft radiance.",The lambent light of the candles created an inviting atmosphere in the room.,FALSE
+,English,Elite,quixotic,adjective,exceedingly idealistic; unrealistic and impractical.,His quixotic quest for true love often led him into ridiculous situations.,FALSE
+,English,Elite,abstruse,adjective,difficult to understand; obscured in meaning or style.,The professor's abstruse lecture left many students confused and questioning their comprehension.,FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed in words; indescribable.,The ineffable joy of holding her newborn baby filled her heart with happiness.,FALSE
+,English,Elite,sagacious,adjective,having or showing keen mental discernment and good judgment; wise.,The sagacious leader was able to navigate the complexities of the situation with ease.,FALSE
+,English,Elite,vociferous,adjective,expressing or characterized by vehement opinions; loud and forceful.,The vociferous crowd demanded immediate action from the government.,FALSE
+,English,Elite,cogent,adjective,"clear, logical, and convincing; making a strong case.",Her cogent argument swayed many undecided voters in the debate.,FALSE
+,English,Elite,mellifluous,adjective,pleasant to hear; sweet or musical; pleasant sounding.,The singer's mellifluous voice captivated the audience at the concert.,FALSE
+,English,Elite,pulchritudinous,adjective,physically beautiful; attractive.,The pulchritudinous landscape was a testament to nature's artistry.,FALSE
+,English,Elite,serendipity,noun,the occurrence of events by chance in a happy or beneficial way.,"Their meeting was pure serendipity, as neither had planned to be in the café that afternoon.",FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time.,"The beauty of the sunset is ephemeral, fading into night within moments.",FALSE
+,English,Elite,ubiquitous,adjective,"present, appearing, or found everywhere.","Smartphones have become ubiquitous, affecting how we communicate and interact with the world.",FALSE
+,English,Elite,quintessential,adjective,representing the most perfect or typical example of a quality or class.,"Her dress was the quintessential elegance, embodying classic beauty and style.",FALSE
+,English,Elite,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of the city streets made it difficult to concentrate.,FALSE
+,English,Elite,magnanimous,adjective,"generous or forgiving, especially toward a rival or less powerful person.","He was magnanimous in victory, offering congratulations to his opponent.",FALSE
+,English,Elite,insidious,adjective,"proceeding in a gradual, subtle way, but with harmful effects.","The insidious effects of stress can accumulate over time, leading to serious health issues.",FALSE
+,English,Elite,juxtaposition,noun,the fact of two things being seen or placed close together for contrasting effect.,The juxtaposition of modern architecture with historic buildings creates a unique cityscape.,FALSE
+,English,Elite,parsimonious,adjective,unwilling to spend money or use resources; stingy or frugal.,"His parsimonious habits led him to cut unnecessary expenses, saving for his future.",FALSE
+,English,Elite,plethora,noun,a large or excessive amount of something.,"There was a plethora of options available, making the decision quite overwhelming.",FALSE
+,English,Elite,quixotic,adjective,exceedingly idealistic; unrealistic and impractical.,His quixotic quest to end world hunger led him to dedicate his life to charitable work.,FALSE
+,English,Elite,luminous,adjective,giving off light; bright or shining.,The luminous glow of the moon illuminated the dark forest.,FALSE
+,English,Elite,inscrutable,adjective,impossible to understand or interpret; enigmatic.,Her inscrutable expression left everyone guessing her true feelings.,FALSE
+,English,Elite,obfuscate,verb,to deliberately make something unclear or difficult to understand.,The politician's vague statements seemed designed to obfuscate the real issues.,FALSE
+,English,Elite,precarious,adjective,not securely held or in position; dangerously likely to fall or collapse.,The precarious slope made climbing it a risky endeavor.,FALSE
+,English,Elite,magnanimous,adjective,"generous or forgiving, especially toward a rival or less powerful person.",Her magnanimous gesture of donating to the opposition's charity impressed many.,FALSE
+,English,Elite,serendipity,noun,the occurrence and development of events by chance in a happy or beneficial way.,Finding a $20 bill in an old coat pocket was a delightful moment of serendipity.,FALSE
+,English,Elite,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of the city traffic filled the air with a chaotic noise.,FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time; transient.,"The beauty of the sunset was ephemeral, fading away in mere minutes.",FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed or described in words.,The ineffable joy of holding her newborn baby was overwhelming.,FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time,"Many digital trends are ephemeral, fading away within months.",FALSE
+,English,Elite,mellifluous,adjective,smooth and sweet-sounding,Her mellifluous voice captivated the entire audience.,FALSE
+,English,Elite,alacrity,noun,brisk and cheerful readiness,"He accepted the job offer with alacrity, eager to begin his new career.",FALSE
+,English,Elite,obfuscate,verb,to deliberately make something unclear or difficult to understand,The politician attempted to obfuscate the truth with vague statements.,FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed in words,"The beauty of the sunrise was ineffable, leaving us in silent awe.",FALSE
+,English,Elite,lachrymose,adjective,sad or teary,The film was so lachrymose that it left the audience in tears.,FALSE
+,English,Elite,ubiquitous,adjective,"present, appearing, or found everywhere",Smartphones have become ubiquitous in modern society.,FALSE
+,English,Elite,perfunctory,adjective,carried out with a minimum of effort or reflection,His perfunctory greeting suggested he was uninterested in the conversation.,FALSE
+,English,Elite,sagacious,adjective,having or showing keen mental discernment and good judgment,Her sagacious advice helped him navigate the complex situation.,FALSE
+,English,Elite,quixotic,adjective,exceedingly idealistic; unrealistic and impractical,His quixotic quest for world peace often led him into conflicts with pragmatists.,FALSE
+,English,Elite,apotheosis,noun,the highest point in the development of something; a culmination or climax.,The apotheosis of her career came when she was awarded the Nobel Prize.,FALSE
+,English,Elite,untenable,adjective,not able to be maintained or defended against attack or objection.,The argument he presented was ultimately deemed untenable in the face of contrary evidence.,FALSE
+,English,Elite,obfuscate,verb,to deliberately make something unclear or difficult to understand.,The report was filled with jargon to obfuscate the true nature of the findings.,FALSE
+,English,Elite,mellifluous,adjective,having a pleasant and musical sound; sweet sounding.,Her mellifluous voice enchanted the audience throughout the performance.,FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed in words; indescribable.,"The beauty of the sunset was ineffable, leaving everyone in silent awe.",FALSE
+,English,Elite,serendipity,noun,the occurrence and development of events by chance in a happy or beneficial way.,"Their meeting at the cafe was pure serendipity, leading to a lifelong friendship.",FALSE
+,English,Elite,verisimilitude,noun,the appearance of being true or real; plausibility.,The novel's verisimilitude made it a compelling narrative that resonated with readers.,FALSE
+,English,Elite,sequester,verb,to isolate or hide away someone or something.,The jury was sequestered for the duration of the high-profile trial to avoid outside influence.,FALSE
+,English,Elite,perfunctory,adjective,carried out with a minimum of effort or reflection; cursory.,His perfunctory response indicated a lack of genuine interest in the topic.,FALSE
+,English,Elite,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of the city streets made conversation nearly impossible.,FALSE
+,English,Elite,aberration,noun,"a departure from what is normal, usual, or expected, typically one that is unwelcome.",The sudden drop in temperature was an aberration in the otherwise warm summer.,FALSE
+,English,Elite,cacophony,noun,"a harsh, discordant mixture of sounds.",The cacophony of the city made it difficult to concentrate.,FALSE
+,English,Elite,dichotomy,noun,a division or contrast between two things that are represented as being opposed or entirely different.,The dichotomy between the rich and the poor continues to widen in many societies.,FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time.,The ephemeral beauty of the sunset left us in awe.,FALSE
+,English,Elite,hierarchy,noun,a system in which members of an organization or society are ranked according to relative status or authority.,"In a corporate hierarchy, decisions often trickle down from the top executives.",FALSE
+,English,Elite,juxtaposition,noun,the fact of two things being seen or placed close together with contrasting effect.,The juxtaposition of the modern art against the classical architecture was striking.,FALSE
+,English,Elite,magnanimous,adjective,"generous or forgiving, especially toward a rival or less powerful person.",Her magnanimous gesture of offering help was appreciated by everyone.,FALSE
+,English,Elite,ostentatious,adjective,characterized by vulgar or pretentious display; designed to impress or attract notice.,His ostentatious lifestyle drew both admiration and criticism.,FALSE
+,English,Elite,quintessential,adjective,representing the most perfect or typical example of a quality or class.,"She is the quintessential student, excelling in all subjects.",FALSE
+,English,Elite,serendipity,noun,the occurrence and development of events by chance in a happy or beneficial way.,Finding the rare book at a yard sale was pure serendipity.,FALSE
+,English,Elite,ubiquitous,adjective,"present, appearing, or found everywhere",Smartphones have become ubiquitous in modern society.,FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, fading within moments.",FALSE
+,English,Elite,serendipity,noun,the occurrence of events by chance in a happy or beneficial way,Finding that rare book in the library was pure serendipity.,FALSE
+,English,Elite,syncretism,noun,"the amalgamation of different religions, cultures, or schools of thought",The festival exemplified the syncretism of various cultural traditions.,FALSE
+,English,Elite,esoteric,adjective,intended for or likely to be understood by only a small number of people with a specialized knowledge,His lecture on quantum physics was filled with esoteric terms unfamiliar to most.,FALSE
+,English,Elite,anachronistic,adjective,belonging to a period other than that being portrayed,The film was criticized for its anachronistic portrayal of ancient civilizations.,FALSE
+,English,Elite,quintessential,adjective,representing the most perfect or typical example of a quality or class,"She is the quintessential artist, embodying creativity and innovation.",FALSE
+,English,Elite,juxtaposition,noun,the fact of two things being seen or placed close together with contrasting effect,The juxtaposition of the two paintings highlighted their differing styles.,FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed in words,"The beauty of the landscape was ineffable, leaving us speechless.",FALSE
+,English,Elite,quixotic,adjective,exceedingly idealistic; unrealistic and impractical,His quixotic quest for world peace was admirable but ultimately unattainable.,FALSE
+,English,Elite,perseverance,noun,the steadfastness in doing something despite difficulty or delay in achieving success,Her perseverance in the face of constant challenges ultimately led to her groundbreaking discoveries.,FALSE
+,English,Elite,ubiquitous,adjective,"present, appearing, or found everywhere","Smartphones have become ubiquitous in modern society, with nearly everyone owning one.",FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed in words,"The beauty of the sunrise over the mountains was ineffable, leaving us speechless.",FALSE
+,English,Elite,cogent,adjective,"clear, logical, and convincing",The lawyer presented a cogent argument that swayed the jury's opinion.,FALSE
+,English,Elite,sanguine,adjective,"optimistic or positive, especially in an apparently bad or difficult situation","Despite the setbacks, she remained sanguine about the project's eventual success.",FALSE
+,English,Elite,obfuscate,verb,"to confuse, bewilder, or stupefy",The company's complicated jargon served to obfuscate their real intentions.,FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, fading away in mere moments.",FALSE
+,English,Elite,meticulous,adjective,showing great attention to detail; very careful and precise,Her meticulous nature ensured that every aspect of the project was perfect.,FALSE
+,English,Elite,acumen,noun,"the ability to make good judgments and quick decisions, typically in a particular domain",His business acumen helped the startup thrive in a competitive market.,FALSE
+,English,Elite,quintessential,adjective,representing the most perfect or typical example of a quality or class,"She is the quintessential artist, embodying creativity and passion in every piece.",FALSE
+,English,Elite,quintessential,adjective,representing the most perfect or typical example of a quality or class.,"She is the quintessential artist, embodying creativity and passion.",FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed in words.,"The beauty of the sunset was ineffable, leaving everyone speechless.",FALSE
+,English,Elite,perfunctory,adjective,carried out with a minimum of effort or reflection.,His perfunctory response indicated a lack of genuine interest in the matter.,FALSE
+,English,Elite,ubiquitous,adjective,"present, appearing, or found everywhere.","Smartphones have become ubiquitous in modern society, seen in nearly every hand.",FALSE
+,English,Elite,belligerent,adjective,hostile and aggressive.,The belligerent attitude of the crowd escalated the tension at the event.,FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time.,The beauty of the ephemeral flowers reminded us to appreciate fleeting moments.,FALSE
+,English,Elite,cogent,adjective,"clear, logical, and convincing.",Her cogent argument swayed many members of the jury.,FALSE
+,English,Elite,mellifluous,adjective,sweet or musical; pleasant to hear.,The singer's mellifluous voice captivated the audience.,FALSE
+,English,Elite,nefarious,adjective,wicked or criminal.,The nefarious plot was uncovered before any harm could be done.,FALSE
+,English,Elite,insipid,adjective,lacking flavor or vigor.,The insipid dialogue in the film made it hard to stay engaged.,FALSE
+,English,Elite,ephemeral,adjective,lasting for a very short time,"The beauty of the sunset was ephemeral, fading away in moments.",FALSE
+,English,Elite,ineffable,adjective,too great or extreme to be expressed in words,The ineffable joy of holding her newborn child filled her heart.,FALSE
+,English,Elite,antipathy,noun,a deep-seated feeling of aversion,His antipathy towards crowded places made him avoid large gatherings.,FALSE
+,English,Elite,obfuscate,verb,to deliberately make something difficult to understand,The report was filled with jargon that seemed designed to obfuscate the truth.,FALSE
+,English,Elite,serendipity,noun,the occurrence of events by chance in a happy or beneficial way,"Their meeting at the café was pure serendipity, leading to a lifelong friendship.",FALSE
+,English,Elite,quintessential,adjective,representing the most perfect or typical example of a quality or class,"She is the quintessential artist, embodying creativity in every project.",FALSE
+,English,Elite,lugubrious,adjective,looking or sounding sad and dismal,His lugubrious expression at the party was hard to overlook.,FALSE
+,English,Elite,temerity,noun,excessive confidence or boldness,She had the temerity to challenge the established norms.,FALSE
+,English,Elite,ubiquitous,adjective,"present, appearing, or found everywhere",Smartphones have become ubiquitous in modern society.,FALSE
+,English,Elite,neologism,noun,a newly coined word or expression,The internet has given rise to many neologisms that reflect contemporary culture.,FALSE
