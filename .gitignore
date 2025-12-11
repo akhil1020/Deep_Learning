@@ -1,0 +1,42 @@
+# Ignore virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# VS Code settings folder
+.vscode/
+
+# Ignore dataset files (optional: if datasets are large or generated)
+# dataset/*.csv
+# dataset/*.xlsx
+training.1600000.processed.noemoticon.csv
+Vocab Database.xlsx
+MNIST_test.csv
+MNIST_train.csv
+
+# Ignore Python cache and logs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore models, weights, large binary files
+*.pth
+*.pt
+*.ckpt
+
+# Ignore JSON data files if you want (optional)
+vocab_nested.json
+csv_to_json.ipynb 
+
+# OS files
+.DS_Store
+
+# Ignore output files from training/testing (optional)
+best_model.pth
+
